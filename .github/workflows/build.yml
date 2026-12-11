@@ -12,7 +12,7 @@ jobs:
 
     - name: Unzip Source Code
       run: |
-        unzip source_code.zip
+        unzip -o source_code.zip
         rm source_code.zip
 
     - name: Set up Java
